@@ -2372,5 +2372,179 @@
    2048
   ],
   "scanned": "2026-12-30"
+ },
+ "PSP_009497_2210": {
+  "id": "PSP_009497_2210",
+  "title": "Eroded mesa in western Cydonia region",
+  "date": "2008-08-05",
+  "lat": 40.6412,
+  "lon": 349.431,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_009400_009499/PSP_009497_2210/PSP_009497_2210_RED.browse.jpg",
+  "score": [
+   124,
+   88,
+   373,
+   1732
+  ],
+  "shape": [
+   3449,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/PSP/ORB_009400_009499/PSP_009497_2210/PSP_009497_2210_RED5_0.IMG",
+  "rawScore": [
+   65,
+   0,
+   101,
+   37143
+  ],
+  "rawShape": [
+   40000,
+   1024
+  ]
+ },
+ "ESP_074128_1335": {
+  "id": "ESP_074128_1335",
+  "title": "Rectilinear ridges near ice-rich material in Nereidum Montes",
+  "date": "2022-05-20",
+  "lat": -46.0298,
+  "lon": 308.506,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_074100_074199/ESP_074128_1335/ESP_074128_1335_RED.browse.jpg",
+  "score": [
+   169,
+   79,
+   1562,
+   2186
+  ],
+  "shape": [
+   4333,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_074100_074199/ESP_074128_1335/ESP_074128_1335_RED5_0.IMG",
+  "rawScore": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rawShape": [
+   25000,
+   512
+  ]
+ },
+ "ESP_032413_1490": {
+  "id": "ESP_032413_1490",
+  "title": "Possible olivine-rich slope on mound northwest of Hellas Planitia",
+  "date": "2013-06-26",
+  "lat": -30.759,
+  "lon": 46.3941,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_032400_032499/ESP_032413_1490/ESP_032413_1490_RED.browse.jpg",
+  "score": [
+   270,
+   181,
+   885,
+   2032
+  ],
+  "shape": [
+   3016,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_074405_1545": {
+  "id": "ESP_074405_1545",
+  "title": "Layers and sinuous ridges in crater",
+  "date": "2022-06-10",
+  "lat": -25.3997,
+  "lon": 302.633,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_074400_074499/ESP_074405_1545/ESP_074405_1545_RED.browse.jpg",
+  "score": [
+   104,
+   60,
+   1893,
+   3810
+  ],
+  "shape": [
+   4429,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_025525_2130": {
+  "id": "ESP_025525_2130",
+  "title": "Fractured mound near Phlegra Montes",
+  "date": "2012-01-06",
+  "lat": 32.6475,
+  "lon": 166.166,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_025500_025599/ESP_025525_2130/ESP_025525_2130_RED.browse.jpg",
+  "score": [
+   225,
+   0,
+   306,
+   1001
+  ],
+  "shape": [
+   5448,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_040163_1880": {
+  "id": "ESP_040163_1880",
+  "title": "Clusters of buttes and mesas among flows south of western Cerberus Fossae",
+  "date": "2015-02-20",
+  "lat": 7.8478,
+  "lon": 149.687,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_040100_040199/ESP_040163_1880/ESP_040163_1880_RED.browse.jpg",
+  "score": [
+   115,
+   62,
+   1590,
+   1893
+  ],
+  "shape": [
+   3741,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_019310_1680": {
+  "id": "ESP_019310_1680",
+  "title": "Layered mound in Melas region",
+  "date": "2010-09-09",
+  "lat": -11.8059,
+  "lon": 289.037,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_019300_019399/ESP_019310_1680/ESP_019310_1680_RED.browse.jpg",
+  "score": [
+   250,
+   137,
+   391,
+   1649
+  ],
+  "shape": [
+   3466,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_014029_1815": {
+  "id": "ESP_014029_1815",
+  "title": "Curvilinear ridges and cratered plain in Amenthes region",
+  "date": "2009-07-24",
+  "lat": 1.5499,
+  "lon": 104.358,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_014000_014099/ESP_014029_1815/ESP_014029_1815_RED.browse.jpg",
+  "score": [
+   119,
+   72,
+   1228,
+   2355
+  ],
+  "shape": [
+   4630,
+   2048
+  ],
+  "scanned": "2026-12-30"
  }
 }
