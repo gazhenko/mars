@@ -136,7 +136,10 @@ def main():
     for path in paths:
         # Compare the real deployed bytes, including both crops for each lead.
         url = PAGES + path.relative_to("public").as_posix()
-        with urllib.request.urlopen(url, timeout=45) as response:
+        request = urllib.request.Request(
+            url, headers={"User-Agent": "Mars-Watch/1.0 (+https://github.com/gazhenko/mars)"}
+        )
+        with urllib.request.urlopen(request, timeout=45) as response:
             check(response.read() == (root / path).read_bytes(), f"Out of sync: {url}")
     print(f"Verified {len(paths)} public survey files")
 
