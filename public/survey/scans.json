@@ -1,0 +1,2376 @@
+{
+ "ESP_080970_2210": {
+  "id": "ESP_080970_2210",
+  "title": "Terrain sample in Cydonia region",
+  "date": "2023-11-04",
+  "lat": 41.1039,
+  "lon": 353.591,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_080900_080999/ESP_080970_2210/ESP_080970_2210_RED.browse.jpg",
+  "score": [
+   90,
+   59,
+   1791,
+   920
+  ],
+  "shape": [
+   2000,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_080900_080999/ESP_080970_2210/ESP_080970_2210_RED5_0.IMG",
+  "rawScore": [
+   112,
+   0,
+   468,
+   4434
+  ],
+  "rawShape": [
+   10000,
+   512
+  ]
+ },
+ "ESP_077288_1890": {
+  "id": "ESP_077288_1890",
+  "title": "Pyramidal mound on Syrtis Major Planum",
+  "date": "2023-01-21",
+  "lat": 8.8438,
+  "lon": 78.2014,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_077200_077299/ESP_077288_1890/ESP_077288_1890_RED.browse.jpg",
+  "score": [
+   87,
+   0,
+   1531,
+   3703
+  ],
+  "shape": [
+   5480,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_077200_077299/ESP_077288_1890/ESP_077288_1890_RED5_0.IMG",
+  "rawScore": [
+   58,
+   0,
+   47,
+   32153
+  ],
+  "rawShape": [
+   35000,
+   512
+  ]
+ },
+ "ESP_021897_2030": {
+  "id": "ESP_021897_2030",
+  "title": "Crater surrounded by pyramidal and elliptical dome hills",
+  "date": "2011-03-29",
+  "lat": 22.5723,
+  "lon": 216.023,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_021800_021899/ESP_021897_2030/ESP_021897_2030_RED.browse.jpg",
+  "score": [
+   188,
+   79,
+   794,
+   1333
+  ],
+  "shape": [
+   3432,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_021800_021899/ESP_021897_2030/ESP_021897_2030_RED5_0.IMG",
+  "rawScore": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rawShape": [
+   40000,
+   1024
+  ]
+ },
+ "PSP_007770_2205": {
+  "id": "PSP_007770_2205",
+  "title": "Mounds in Cydonia region",
+  "date": "2008-03-23",
+  "lat": 40.1456,
+  "lon": 346.395,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_007700_007799/PSP_007770_2205/PSP_007770_2205_RED.browse.jpg",
+  "score": [
+   130,
+   63,
+   989,
+   2529
+  ],
+  "shape": [
+   4039,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/PSP/ORB_007700_007799/PSP_007770_2205/PSP_007770_2205_RED5_0.IMG",
+  "rawScore": [
+   45,
+   0,
+   452,
+   39897
+  ],
+  "rawShape": [
+   50000,
+   1024
+  ]
+ },
+ "ESP_084583_2200": {
+  "id": "ESP_084583_2200",
+  "title": "Massifs group near Cydonia Labyrinthus",
+  "date": "2024-08-12",
+  "lat": 39.7114,
+  "lon": 348.527,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_084500_084599/ESP_084583_2200/ESP_084583_2200_RED.browse.jpg",
+  "score": [
+   109,
+   42,
+   478,
+   1283
+  ],
+  "shape": [
+   3363,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_084500_084599/ESP_084583_2200/ESP_084583_2200_RED5_0.IMG",
+  "rawScore": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rawShape": [
+   18500,
+   512
+  ]
+ },
+ "PSP_007638_2210": {
+  "id": "PSP_007638_2210",
+  "title": "Large flat-topped mesa in western Cydonia region",
+  "date": "2008-03-13",
+  "lat": 40.7559,
+  "lon": 350.737,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_007600_007699/PSP_007638_2210/PSP_007638_2210_RED.browse.jpg",
+  "score": [
+   190,
+   102,
+   221,
+   558
+  ],
+  "shape": [
+   4094,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/PSP/ORB_007600_007699/PSP_007638_2210/PSP_007638_2210_RED5_0.IMG",
+  "rawScore": [
+   66,
+   0,
+   144,
+   12173
+  ],
+  "rawShape": [
+   50000,
+   1024
+  ]
+ },
+ "ESP_083001_2155": {
+  "id": "ESP_083001_2155",
+  "title": "Eroded step massif in Cydonia Mensae",
+  "date": "2024-04-10",
+  "lat": 35.2335,
+  "lon": 345.817,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_083000_083099/ESP_083001_2155/ESP_083001_2155_RED.browse.jpg",
+  "score": [
+   115,
+   70,
+   546,
+   3508
+  ],
+  "shape": [
+   3719,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_083000_083099/ESP_083001_2155/ESP_083001_2155_RED5_0.IMG",
+  "rawScore": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rawShape": [
+   20000,
+   512
+  ]
+ },
+ "PSP_008337_2160": {
+  "id": "PSP_008337_2160",
+  "title": "Knobs in the Cydonia region",
+  "date": "2008-05-07",
+  "lat": 35.7898,
+  "lon": 344.385,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_008300_008399/PSP_008337_2160/PSP_008337_2160_RED.browse.jpg",
+  "score": [
+   107,
+   74,
+   878,
+   2405
+  ],
+  "shape": [
+   4090,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/PSP/ORB_008300_008399/PSP_008337_2160/PSP_008337_2160_RED5_0.IMG",
+  "rawScore": [
+   55,
+   0,
+   31,
+   11397
+  ],
+  "rawShape": [
+   50000,
+   1024
+  ]
+ },
+ "ESP_019334_2190": {
+  "id": "ESP_019334_2190",
+  "title": "Mesas in Cydonia region",
+  "date": "2010-09-11",
+  "lat": 38.8944,
+  "lon": 347.354,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_019300_019399/ESP_019334_2190/ESP_019334_2190_RED.browse.jpg",
+  "score": [
+   114,
+   60,
+   806,
+   2758
+  ],
+  "shape": [
+   3927,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_019300_019399/ESP_019334_2190/ESP_019334_2190_RED5_0.IMG",
+  "rawScore": [
+   190,
+   0,
+   155,
+   14550
+  ],
+  "rawShape": [
+   25000,
+   512
+  ]
+ },
+ "PSP_005924_2210": {
+  "id": "PSP_005924_2210",
+  "title": "Buttes and knobs in Cydonia region",
+  "date": "2007-11-01",
+  "lat": 40.6004,
+  "lon": 350.595,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_005900_005999/PSP_005924_2210/PSP_005924_2210_RED.browse.jpg",
+  "score": [
+   152,
+   93,
+   377,
+   1628
+  ],
+  "shape": [
+   3432,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/PSP/ORB_005900_005999/PSP_005924_2210/PSP_005924_2210_RED5_0.IMG",
+  "rawScore": [
+   104,
+   0,
+   547,
+   25073
+  ],
+  "rawShape": [
+   40000,
+   1024
+  ]
+ },
+ "ESP_093325_2190": {
+  "id": "ESP_093325_2190",
+  "title": "Massif on layered bedrock in Cydonia Colles",
+  "date": "2026-06-24",
+  "lat": 38.9055,
+  "lon": 349.033,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093300_093399/ESP_093325_2190/ESP_093325_2190_RED.browse.jpg",
+  "score": [
+   101,
+   90,
+   1867,
+   2129
+  ],
+  "shape": [
+   2894,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_093300_093399/ESP_093325_2190/ESP_093325_2190_RED5_0.IMG",
+  "rawScore": [
+   0,
+   0,
+   0,
+   0
+  ],
+  "rawShape": [
+   15000,
+   512
+  ]
+ },
+ "ESP_078056_2180": {
+  "id": "ESP_078056_2180",
+  "title": "Massifs on layered bedrock in south Cydonia Colles",
+  "date": "2023-03-22",
+  "lat": 37.6753,
+  "lon": 347.894,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_078000_078099/ESP_078056_2180/ESP_078056_2180_RED.browse.jpg",
+  "score": [
+   157,
+   101,
+   1579,
+   2115
+  ],
+  "shape": [
+   4335,
+   2048
+  ],
+  "scanned": "2026-12-30",
+  "raw": "https://hirise-pds.lpl.arizona.edu/PDS/EDR/ESP/ORB_078000_078099/ESP_078056_2180/ESP_078056_2180_RED5_0.IMG",
+  "rawScore": [
+   80,
+   0,
+   460,
+   5663
+  ],
+  "rawShape": [
+   25000,
+   512
+  ]
+ },
+ "PSP_008429_2215": {
+  "id": "PSP_008429_2215",
+  "title": "Stepped massif in northern Cydonia region",
+  "date": "2008-05-14",
+  "lat": 41.2997,
+  "lon": 351.186,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_008400_008499/PSP_008429_2215/PSP_008429_2215_RED.browse.jpg",
+  "score": [
+   166,
+   78,
+   1469,
+   1439
+  ],
+  "shape": [
+   3391,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_008574_2210": {
+  "id": "PSP_008574_2210",
+  "title": "Eroded mesa in western Cydonia region",
+  "date": "2008-05-25",
+  "lat": 40.8233,
+  "lon": 351.535,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_008500_008599/PSP_008574_2210/PSP_008574_2210_RED.browse.jpg",
+  "score": [
+   143,
+   78,
+   632,
+   3137
+  ],
+  "shape": [
+   3424,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_076381_2190": {
+  "id": "ESP_076381_2190",
+  "title": "Massifs on layered bedrock in Cydonia Colles",
+  "date": "2022-11-11",
+  "lat": 38.9875,
+  "lon": 347.826,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_076300_076399/ESP_076381_2190/ESP_076381_2190_RED.browse.jpg",
+  "score": [
+   185,
+   0,
+   1454,
+   4741
+  ],
+  "shape": [
+   5266,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_003234_2210": {
+  "id": "PSP_003234_2210",
+  "title": "Massif erosional features in Cydonia region",
+  "date": "2007-04-05",
+  "lat": 40.7729,
+  "lon": 350.544,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_003200_003299/PSP_003234_2210/PSP_003234_2210_RED.browse.jpg",
+  "score": [
+   81,
+   53,
+   831,
+   630
+  ],
+  "shape": [
+   1612,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_087418_2185": {
+  "id": "ESP_087418_2185",
+  "title": "Massifs on layered bedrock in Cydonia Colles",
+  "date": "2025-03-20",
+  "lat": 38.376,
+  "lon": 348.351,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_087400_087499/ESP_087418_2185/ESP_087418_2185_RED.browse.jpg",
+  "score": [
+   99,
+   61,
+   1128,
+   1166
+  ],
+  "shape": [
+   3938,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_007981_2205": {
+  "id": "PSP_007981_2205",
+  "title": "Mounds in Cydonia region",
+  "date": "2008-04-09",
+  "lat": 40.0011,
+  "lon": 344.843,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_007900_007999/PSP_007981_2205/PSP_007981_2205_RED.browse.jpg",
+  "score": [
+   136,
+   80,
+   1310,
+   2048
+  ],
+  "shape": [
+   4151,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_018411_2235": {
+  "id": "ESP_018411_2235",
+  "title": "Rounded mounds in Cydonia region",
+  "date": "2010-07-01",
+  "lat": 43.1472,
+  "lon": 346.163,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_018400_018499/ESP_018411_2235/ESP_018411_2235_RED.browse.jpg",
+  "score": [
+   214,
+   122,
+   1063,
+   2342
+  ],
+  "shape": [
+   3945,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_064656_2210": {
+  "id": "ESP_064656_2210",
+  "title": "Mesas in Cydonia region",
+  "date": "2020-05-12",
+  "lat": 40.5569,
+  "lon": 349.86,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_064600_064699/ESP_064656_2210/ESP_064656_2210_RED.browse.jpg",
+  "score": [
+   127,
+   92,
+   864,
+   2379
+  ],
+  "shape": [
+   4420,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_056467_2210": {
+  "id": "ESP_056467_2210",
+  "title": "Massifs along edge of Cydonia Labyrinthus",
+  "date": "2018-08-13",
+  "lat": 40.8616,
+  "lon": 348.787,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_056400_056499/ESP_056467_2210/ESP_056467_2210_RED.browse.jpg",
+  "score": [
+   233,
+   0,
+   1459,
+   2773
+  ],
+  "shape": [
+   6081,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_016723_2190": {
+  "id": "ESP_016723_2190",
+  "title": "Knobs in Cydonia region",
+  "date": "2010-02-19",
+  "lat": 38.4755,
+  "lon": 352.455,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_016700_016799/ESP_016723_2190/ESP_016723_2190_RED.browse.jpg",
+  "score": [
+   150,
+   96,
+   598,
+   747
+  ],
+  "shape": [
+   5009,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_046261_2155": {
+  "id": "ESP_046261_2155",
+  "title": "Eroded step massif in Cydonia Mensae",
+  "date": "2016-06-09",
+  "lat": 35.2069,
+  "lon": 345.842,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_046200_046299/ESP_046261_2155/ESP_046261_2155_RED.browse.jpg",
+  "score": [
+   87,
+   53,
+   1202,
+   2479
+  ],
+  "shape": [
+   4434,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_002166_2205": {
+  "id": "PSP_002166_2205",
+  "title": "Stepped massif in Cydonia region",
+  "date": "2007-01-12",
+  "lat": 40.0554,
+  "lon": 348.16,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_002100_002199/PSP_002166_2205/PSP_002166_2205_RED.browse.jpg",
+  "score": [
+   208,
+   114,
+   420,
+   803
+  ],
+  "shape": [
+   3044,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_066529_2210": {
+  "id": "ESP_066529_2210",
+  "title": "Massif with channel on edge of Cydonia Labyrinthus",
+  "date": "2020-10-05",
+  "lat": 40.6081,
+  "lon": 347.897,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_066500_066599/ESP_066529_2210/ESP_066529_2210_RED.browse.jpg",
+  "score": [
+   69,
+   0,
+   1012,
+   442
+  ],
+  "shape": [
+   6527,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_056533_2205": {
+  "id": "ESP_056533_2205",
+  "title": "Massif on edge of Cydonia Labyrinthus",
+  "date": "2018-08-18",
+  "lat": 40.1423,
+  "lon": 347.73,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_056500_056599/ESP_056533_2205/ESP_056533_2205_RED.browse.jpg",
+  "score": [
+   556,
+   0,
+   551,
+   1743
+  ],
+  "shape": [
+   8482,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_055003_2230": {
+  "id": "ESP_055003_2230",
+  "title": "Massifs in Cydonia Labyrinthus",
+  "date": "2018-04-21",
+  "lat": 42.863,
+  "lon": 349.777,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_055000_055099/ESP_055003_2230/ESP_055003_2230_RED.browse.jpg",
+  "score": [
+   124,
+   73,
+   683,
+   936
+  ],
+  "shape": [
+   3956,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_055069_2210": {
+  "id": "ESP_055069_2210",
+  "title": "Massifs along edge of Cydonia Labyrinthus",
+  "date": "2018-04-26",
+  "lat": 40.6809,
+  "lon": 348.37,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_055000_055099/ESP_055069_2210/ESP_055069_2210_RED.browse.jpg",
+  "score": [
+   110,
+   59,
+   863,
+   2939
+  ],
+  "shape": [
+   5016,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_046696_2210": {
+  "id": "ESP_046696_2210",
+  "title": "Massifs along edge of Cydonia Labyrinthus",
+  "date": "2016-07-13",
+  "lat": 40.7135,
+  "lon": 349.094,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_046600_046699/ESP_046696_2210/ESP_046696_2210_RED.browse.jpg",
+  "score": [
+   206,
+   91,
+   425,
+   1326
+  ],
+  "shape": [
+   3745,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_046340_2175": {
+  "id": "ESP_046340_2175",
+  "title": "Massifs on layered bedrock in south Cydonia Colles",
+  "date": "2016-06-15",
+  "lat": 37.1717,
+  "lon": 348.737,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_046300_046399/ESP_046340_2175/ESP_046340_2175_RED.browse.jpg",
+  "score": [
+   148,
+   124,
+   419,
+   2132
+  ],
+  "shape": [
+   3690,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_057786_2190": {
+  "id": "ESP_057786_2190",
+  "title": "Massifs in Cydonia Colles",
+  "date": "2018-11-24",
+  "lat": 38.567,
+  "lon": 348.782,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_057700_057799/ESP_057786_2190/ESP_057786_2190_RED.browse.jpg",
+  "score": [
+   117,
+   63,
+   481,
+   1823
+  ],
+  "shape": [
+   4265,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_028380_2190": {
+  "id": "ESP_028380_2190",
+  "title": "Mesas in Cydonia region",
+  "date": "2012-08-15",
+  "lat": 38.7576,
+  "lon": 345.834,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_028300_028399/ESP_028380_2190/ESP_028380_2190_RED.browse.jpg",
+  "score": [
+   104,
+   54,
+   603,
+   3032
+  ],
+  "shape": [
+   4849,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_094261_2215": {
+  "id": "ESP_094261_2215",
+  "title": "Clustered mesas and buttes in northern Cydonia region",
+  "date": "2026-09-05",
+  "lat": 41.1904,
+  "lon": 350.817,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094200_094299/ESP_094261_2215/ESP_094261_2215_RED.browse.jpg",
+  "score": [
+   202,
+   101,
+   1472,
+   1907
+  ],
+  "shape": [
+   3004,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_077133_2165": {
+  "id": "ESP_077133_2165",
+  "title": "Eroded step massif in Cydonia Mensae",
+  "date": "2023-01-09",
+  "lat": 36.3735,
+  "lon": 344.418,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_077100_077199/ESP_077133_2165/ESP_077133_2165_RED.browse.jpg",
+  "score": [
+   112,
+   0,
+   1181,
+   741
+  ],
+  "shape": [
+   5418,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_018134_2235": {
+  "id": "ESP_018134_2235",
+  "title": "Rounded mounds in Cydonia region",
+  "date": "2010-06-09",
+  "lat": 43.3786,
+  "lon": 348.605,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_018100_018199/ESP_018134_2235/ESP_018134_2235_RED.browse.jpg",
+  "score": [
+   202,
+   121,
+   1615,
+   1595
+  ],
+  "shape": [
+   3624,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_085295_2185": {
+  "id": "ESP_085295_2185",
+  "title": "Massif on layered bedrock in Cydonia Colles",
+  "date": "2024-10-06",
+  "lat": 38.45,
+  "lon": 348.574,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_085200_085299/ESP_085295_2185/ESP_085295_2185_RED.browse.jpg",
+  "score": [
+   144,
+   58,
+   884,
+   2363
+  ],
+  "shape": [
+   4213,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_047685_2150": {
+  "id": "ESP_047685_2150",
+  "title": "Layers in mesa south of Cydonia Colles",
+  "date": "2016-09-28",
+  "lat": 34.7197,
+  "lon": 347.391,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_047600_047699/ESP_047685_2150/ESP_047685_2150_RED.browse.jpg",
+  "score": [
+   162,
+   118,
+   1258,
+   2205
+  ],
+  "shape": [
+   4220,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_069272_1775": {
+  "id": "ESP_069272_1775",
+  "title": "Polygonal crater rim",
+  "date": "2021-05-07",
+  "lat": -2.8491,
+  "lon": 39.9051,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_069200_069299/ESP_069272_1775/ESP_069272_1775_RED.browse.jpg",
+  "score": [
+   106,
+   0,
+   1442,
+   2209
+  ],
+  "shape": [
+   5508,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092657_1340": {
+  "id": "ESP_092657_1340",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-05-03",
+  "lat": -45.4242,
+  "lon": 239.074,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092600_092699/ESP_092657_1340/ESP_092657_1340_RED.browse.jpg",
+  "score": [
+   162,
+   112,
+   611,
+   860
+  ],
+  "shape": [
+   3097,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_076647_1740": {
+  "id": "ESP_076647_1740",
+  "title": "Triangular faceted spurs in east Candor Chasma",
+  "date": "2022-12-02",
+  "lat": -5.8855,
+  "lon": 293.372,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_076600_076699/ESP_076647_1740/ESP_076647_1740_RED.browse.jpg",
+  "score": [
+   131,
+   62,
+   141,
+   3841
+  ],
+  "shape": [
+   6576,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_085693_1740": {
+  "id": "ESP_085693_1740",
+  "title": "Triangular faceted spurs in east Candor Chasma",
+  "date": "2024-11-06",
+  "lat": -6.0704,
+  "lon": 291.217,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_085600_085699/ESP_085693_1740/ESP_085693_1740_RED.browse.jpg",
+  "score": [
+   389,
+   50,
+   1635,
+   3014
+  ],
+  "shape": [
+   3662,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_057577_1410": {
+  "id": "ESP_057577_1410",
+  "title": "Rectilinear ridges",
+  "date": "2018-11-07",
+  "lat": -38.6924,
+  "lon": 302.726,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_057500_057599/ESP_057577_1410/ESP_057577_1410_RED.browse.jpg",
+  "score": [
+   240,
+   0,
+   1490,
+   2550
+  ],
+  "shape": [
+   4132,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_084819_1045": {
+  "id": "ESP_084819_1045",
+  "title": "Small scale lobes on isolated mound",
+  "date": "2024-08-30",
+  "lat": -75.0475,
+  "lon": 44.467,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_084800_084899/ESP_084819_1045/ESP_084819_1045_RED.browse.jpg",
+  "score": [
+   192,
+   0,
+   395,
+   1784
+  ],
+  "shape": [
+   2494,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_090611_1330": {
+  "id": "ESP_090611_1330",
+  "title": "Triangular scars on hillslopes",
+  "date": "2025-11-24",
+  "lat": -46.5288,
+  "lon": 305.159,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_090600_090699/ESP_090611_1330/ESP_090611_1330_RED.browse.jpg",
+  "score": [
+   397,
+   61,
+   1186,
+   451
+  ],
+  "shape": [
+   3584,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_077327_1430": {
+  "id": "ESP_077327_1430",
+  "title": "Straight ridges in Hellas Montes",
+  "date": "2023-01-24",
+  "lat": -36.5523,
+  "lon": 99.7884,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_077300_077399/ESP_077327_1430/ESP_077327_1430_RED.browse.jpg",
+  "score": [
+   185,
+   0,
+   288,
+   1834
+  ],
+  "shape": [
+   5457,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092694_1350": {
+  "id": "ESP_092694_1350",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-05-06",
+  "lat": -44.9629,
+  "lon": 308.531,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092600_092699/ESP_092694_1350/ESP_092694_1350_RED.browse.jpg",
+  "score": [
+   182,
+   115,
+   1128,
+   139
+  ],
+  "shape": [
+   3601,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_053051_1950": {
+  "id": "ESP_053051_1950",
+  "title": "Straight ridge-forming material and Gill Crater in west Arabia Terra",
+  "date": "2017-11-20",
+  "lat": 14.9329,
+  "lon": 5.9207,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_053000_053099/ESP_053051_1950/ESP_053051_1950_RED.browse.jpg",
+  "score": [
+   161,
+   79,
+   809,
+   2697
+  ],
+  "shape": [
+   3688,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_003595_2115": {
+  "id": "PSP_003595_2115",
+  "title": "Triangular avalanche scar in Olympus Mons aureole",
+  "date": "2007-05-03",
+  "lat": 31.2482,
+  "lon": 216.357,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_003500_003599/PSP_003595_2115/PSP_003595_2115_RED.browse.jpg",
+  "score": [
+   124,
+   57,
+   803,
+   3508
+  ],
+  "shape": [
+   4616,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_085091_1410": {
+  "id": "ESP_085091_1410",
+  "title": "South facing gullies in unusual rectilinear crater",
+  "date": "2024-09-20",
+  "lat": -38.7295,
+  "lon": 167.424,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_085000_085099/ESP_085091_1410/ESP_085091_1410_RED.browse.jpg",
+  "score": [
+   151,
+   114,
+   608,
+   1472
+  ],
+  "shape": [
+   2906,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_006541_1180": {
+  "id": "PSP_006541_1180",
+  "title": "Channel with rectilinear pattern on floor",
+  "date": "2007-12-19",
+  "lat": -61.638,
+  "lon": 79.2428,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_006500_006599/PSP_006541_1180/PSP_006541_1180_RED.browse.jpg",
+  "score": [
+   146,
+   74,
+   1507,
+   3921
+  ],
+  "shape": [
+   4325,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_036790_1605": {
+  "id": "ESP_036790_1605",
+  "title": "Straight ridges in middle of crater floor in Iapygia region",
+  "date": "2014-06-02",
+  "lat": -19.5696,
+  "lon": 66.3031,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_036700_036799/ESP_036790_1605/ESP_036790_1605_RED.browse.jpg",
+  "score": [
+   347,
+   159,
+   1499,
+   3040
+  ],
+  "shape": [
+   4315,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092127_1355": {
+  "id": "ESP_092127_1355",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-03-22",
+  "lat": -44.2892,
+  "lon": 311.835,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092100_092199/ESP_092127_1355/ESP_092127_1355_RED.browse.jpg",
+  "score": [
+   316,
+   161,
+   314,
+   1288
+  ],
+  "shape": [
+   3652,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_051179_1945": {
+  "id": "ESP_051179_1945",
+  "title": "Rectilinear pattern on floor of crater north of Marth Crater",
+  "date": "2017-06-27",
+  "lat": 14.4678,
+  "lon": 355.472,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_051100_051199/ESP_051179_1945/ESP_051179_1945_RED.browse.jpg",
+  "score": [
+   296,
+   192,
+   742,
+   1275
+  ],
+  "shape": [
+   2582,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_004307_2115": {
+  "id": "PSP_004307_2115",
+  "title": "Triangular avalanche scar in Olympus Mons aureole",
+  "date": "2007-06-28",
+  "lat": 31.4412,
+  "lon": 218.069,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_004300_004399/PSP_004307_2115/PSP_004307_2115_RED.browse.jpg",
+  "score": [
+   77,
+   0,
+   543,
+   3328
+  ],
+  "shape": [
+   4237,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092957_1305": {
+  "id": "ESP_092957_1305",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-05-26",
+  "lat": -49.5206,
+  "lon": 327.842,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092900_092999/ESP_092957_1305/ESP_092957_1305_RED.browse.jpg",
+  "score": [
+   208,
+   89,
+   851,
+   786
+  ],
+  "shape": [
+   2492,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_093762_1320": {
+  "id": "ESP_093762_1320",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-07-28",
+  "lat": -48.0259,
+  "lon": 307.655,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093700_093799/ESP_093762_1320/ESP_093762_1320_RED.browse.jpg",
+  "score": [
+   360,
+   97,
+   494,
+   812
+  ],
+  "shape": [
+   3784,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_093958_1305": {
+  "id": "ESP_093958_1305",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-08-12",
+  "lat": -49.3806,
+  "lon": 355.938,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093900_093999/ESP_093958_1305/ESP_093958_1305_RED.browse.jpg",
+  "score": [
+   236,
+   151,
+   366,
+   380
+  ],
+  "shape": [
+   4103,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_055306_1920": {
+  "id": "ESP_055306_1920",
+  "title": "Straight ridge-forming material south of Gill Crater in west Arabia Terra",
+  "date": "2018-05-14",
+  "lat": 11.9934,
+  "lon": 2.4481,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_055300_055399/ESP_055306_1920/ESP_055306_1920_RED.browse.jpg",
+  "score": [
+   77,
+   0,
+   497,
+   3570
+  ],
+  "shape": [
+   8002,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092984_1330": {
+  "id": "ESP_092984_1330",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-05-28",
+  "lat": -46.4434,
+  "lon": 310.118,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092900_092999/ESP_092984_1330/ESP_092984_1330_RED.browse.jpg",
+  "score": [
+   276,
+   116,
+   1136,
+   1737
+  ],
+  "shape": [
+   4010,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_077287_1415": {
+  "id": "ESP_077287_1415",
+  "title": "Straight ridges running down wall along Reull Vallis",
+  "date": "2023-01-21",
+  "lat": -38.3946,
+  "lon": 111.611,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_077200_077299/ESP_077287_1415/ESP_077287_1415_RED.browse.jpg",
+  "score": [
+   231,
+   90,
+   537,
+   3212
+  ],
+  "shape": [
+   5427,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092549_1335": {
+  "id": "ESP_092549_1335",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-04-24",
+  "lat": -46.1972,
+  "lon": 308.558,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092500_092599/ESP_092549_1335/ESP_092549_1335_RED.browse.jpg",
+  "score": [
+   262,
+   173,
+   1332,
+   898
+  ],
+  "shape": [
+   4106,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_077896_2205": {
+  "id": "ESP_077896_2205",
+  "title": "Straight ridge in northern mid-latitudes",
+  "date": "2023-03-09",
+  "lat": 40.2516,
+  "lon": 36.1463,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_077800_077899/ESP_077896_2205/ESP_077896_2205_RED.browse.jpg",
+  "score": [
+   275,
+   145,
+   1056,
+   1975
+  ],
+  "shape": [
+   3559,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_059634_1365": {
+  "id": "ESP_059634_1365",
+  "title": "Rectilinear ridges at base of gullied slope",
+  "date": "2019-04-17",
+  "lat": -43.4812,
+  "lon": 306.295,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_059600_059699/ESP_059634_1365/ESP_059634_1365_RED.browse.jpg",
+  "score": [
+   173,
+   84,
+   1847,
+   2794
+  ],
+  "shape": [
+   3714,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_090532_1310": {
+  "id": "ESP_090532_1310",
+  "title": "Triangular scars on hillslopes",
+  "date": "2025-11-18",
+  "lat": -48.528,
+  "lon": 302.952,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_090500_090599/ESP_090532_1310/ESP_090532_1310_RED.browse.jpg",
+  "score": [
+   289,
+   142,
+   1706,
+   1915
+  ],
+  "shape": [
+   3551,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092021_1320": {
+  "id": "ESP_092021_1320",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-03-14",
+  "lat": -47.8632,
+  "lon": 325.857,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092000_092099/ESP_092021_1320/ESP_092021_1320_RED.browse.jpg",
+  "score": [
+   228,
+   133,
+   1309,
+   436
+  ],
+  "shape": [
+   3166,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_062836_1920": {
+  "id": "ESP_062836_1920",
+  "title": "Straight ridge-forming material south of Gill Crater in west Arabia Terra",
+  "date": "2019-12-22",
+  "lat": 12.1618,
+  "lon": 4.2632,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_062800_062899/ESP_062836_1920/ESP_062836_1920_RED.browse.jpg",
+  "score": [
+   62,
+   0,
+   1096,
+   6624
+  ],
+  "shape": [
+   8260,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_076528_1320": {
+  "id": "ESP_076528_1320",
+  "title": "Rectilinear ridges and knobs in Nereidum Montes",
+  "date": "2022-11-23",
+  "lat": -47.9679,
+  "lon": 307.169,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_076500_076599/ESP_076528_1320/ESP_076528_1320_RED.browse.jpg",
+  "score": [
+   157,
+   0,
+   824,
+   2973
+  ],
+  "shape": [
+   5186,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_084590_1410": {
+  "id": "ESP_084590_1410",
+  "title": "South facing gullies in unusual rectilinear crater",
+  "date": "2024-08-12",
+  "lat": -38.696,
+  "lon": 167.505,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_084500_084599/ESP_084590_1410/ESP_084590_1410_RED.browse.jpg",
+  "score": [
+   156,
+   0,
+   1043,
+   6418
+  ],
+  "shape": [
+   9268,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092513_1320": {
+  "id": "ESP_092513_1320",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-04-21",
+  "lat": -47.8281,
+  "lon": 212.022,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092500_092599/ESP_092513_1320/ESP_092513_1320_RED.browse.jpg",
+  "score": [
+   218,
+   141,
+   1280,
+   2251
+  ],
+  "shape": [
+   3475,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_085279_2120": {
+  "id": "ESP_085279_2120",
+  "title": "Straight ridge in Nilosyrtis Mensae",
+  "date": "2024-10-05",
+  "lat": 31.7744,
+  "lon": 66.1865,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_085200_085299/ESP_085279_2120/ESP_085279_2120_RED.browse.jpg",
+  "score": [
+   160,
+   82,
+   1611,
+   1824
+  ],
+  "shape": [
+   4148,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_037568_1600": {
+  "id": "ESP_037568_1600",
+  "title": "Straight ridges on crater floor in Iapygia region",
+  "date": "2014-08-01",
+  "lat": -19.6752,
+  "lon": 66.0003,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_037500_037599/ESP_037568_1600/ESP_037568_1600_RED.browse.jpg",
+  "score": [
+   251,
+   116,
+   1459,
+   1229
+  ],
+  "shape": [
+   5412,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_034548_1565": {
+  "id": "ESP_034548_1565",
+  "title": "Semi-rectilinear ridge pattern in light-toned material in basin",
+  "date": "2013-12-09",
+  "lat": -23.4649,
+  "lon": 75.8714,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_034500_034599/ESP_034548_1565/ESP_034548_1565_RED.browse.jpg",
+  "score": [
+   336,
+   171,
+   1218,
+   2860
+  ],
+  "shape": [
+   4880,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_058590_1910": {
+  "id": "ESP_058590_1910",
+  "title": "Straight ridges in northern low latitudes",
+  "date": "2019-01-25",
+  "lat": 10.8556,
+  "lon": 2.4663,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_058500_058599/ESP_058590_1910/ESP_058590_1910_RED.browse.jpg",
+  "score": [
+   139,
+   0,
+   1780,
+   3308
+  ],
+  "shape": [
+   4393,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_088149_2095": {
+  "id": "ESP_088149_2095",
+  "title": "Isolated mound in lava plain",
+  "date": "2025-05-16",
+  "lat": 29.2824,
+  "lon": 192.169,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_088100_088199/ESP_088149_2095/ESP_088149_2095_RED.browse.jpg",
+  "score": [
+   318,
+   123,
+   1628,
+   2358
+  ],
+  "shape": [
+   2927,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_093551_1325": {
+  "id": "ESP_093551_1325",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-07-11",
+  "lat": -46.9905,
+  "lon": 309.44,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093500_093599/ESP_093551_1325/ESP_093551_1325_RED.browse.jpg",
+  "score": [
+   178,
+   109,
+   876,
+   1197
+  ],
+  "shape": [
+   3722,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_090756_1275": {
+  "id": "ESP_090756_1275",
+  "title": "Triangular scars on hillslopes",
+  "date": "2025-12-06",
+  "lat": -51.9115,
+  "lon": 306.359,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_090700_090799/ESP_090756_1275/ESP_090756_1275_RED.browse.jpg",
+  "score": [
+   283,
+   90,
+   338,
+   297
+  ],
+  "shape": [
+   4157,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_025891_2050": {
+  "id": "ESP_025891_2050",
+  "title": "Two isolated mesas in Ceraunius Fossae",
+  "date": "2012-02-03",
+  "lat": 24.6718,
+  "lon": 255.645,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_025800_025899/ESP_025891_2050/ESP_025891_2050_RED.browse.jpg",
+  "score": [
+   287,
+   55,
+   422,
+   2392
+  ],
+  "shape": [
+   6199,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092773_1225": {
+  "id": "ESP_092773_1225",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-05-12",
+  "lat": -57.1746,
+  "lon": 313.61,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092700_092799/ESP_092773_1225/ESP_092773_1225_RED.browse.jpg",
+  "score": [
+   242,
+   134,
+   1069,
+   2512
+  ],
+  "shape": [
+   4204,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_001343_1970": {
+  "id": "PSP_001343_1970",
+  "title": "Polygonal crater fill surrounded by smooth plains",
+  "date": "2006-11-09",
+  "lat": 16.5815,
+  "lon": 130.447,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_001300_001399/PSP_001343_1970/PSP_001343_1970_RED.browse.jpg",
+  "score": [
+   149,
+   0,
+   648,
+   497
+  ],
+  "shape": [
+   6105,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_091771_1355": {
+  "id": "ESP_091771_1355",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-02-23",
+  "lat": -44.5026,
+  "lon": 310.011,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_091700_091799/ESP_091771_1355/ESP_091771_1355_RED.browse.jpg",
+  "score": [
+   207,
+   94,
+   1480,
+   1870
+  ],
+  "shape": [
+   3241,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_091945_1335": {
+  "id": "ESP_091945_1335",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-03-08",
+  "lat": -46.1472,
+  "lon": 240.297,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_091900_091999/ESP_091945_1335/ESP_091945_1335_RED.browse.jpg",
+  "score": [
+   229,
+   110,
+   855,
+   890
+  ],
+  "shape": [
+   3772,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_093007_1045": {
+  "id": "ESP_093007_1045",
+  "title": "Small scale lobes on isolated mound",
+  "date": "2026-05-30",
+  "lat": -74.8448,
+  "lon": 51.3849,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093000_093099/ESP_093007_1045/ESP_093007_1045_RED.browse.jpg",
+  "score": [
+   206,
+   88,
+   596,
+   1285
+  ],
+  "shape": [
+   2201,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_055662_1920": {
+  "id": "ESP_055662_1920",
+  "title": "Straight ridge-forming material south of Gill Crater in west Arabia Terra",
+  "date": "2018-06-11",
+  "lat": 12.1837,
+  "lon": 4.4146,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_055600_055699/ESP_055662_1920/ESP_055662_1920_RED.browse.jpg",
+  "score": [
+   653,
+   0,
+   1093,
+   6190
+  ],
+  "shape": [
+   8291,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_038230_1790": {
+  "id": "ESP_038230_1790",
+  "title": "Transverse aeolian ridges on rectilinear patterned ground",
+  "date": "2014-09-22",
+  "lat": -1.0759,
+  "lon": 352.978,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_038200_038299/ESP_038230_1790/ESP_038230_1790_RED.browse.jpg",
+  "score": [
+   126,
+   111,
+   359,
+   1155
+  ],
+  "shape": [
+   2216,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092325_1335": {
+  "id": "ESP_092325_1335",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-04-07",
+  "lat": -46.3921,
+  "lon": 306.383,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092300_092399/ESP_092325_1335/ESP_092325_1335_RED.browse.jpg",
+  "score": [
+   279,
+   117,
+   1009,
+   591
+  ],
+  "shape": [
+   3604,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_089995_1390": {
+  "id": "ESP_089995_1390",
+  "title": "Subdued triangular dark dunes",
+  "date": "2025-10-07",
+  "lat": -40.7362,
+  "lon": 201.099,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_089900_089999/ESP_089995_1390/ESP_089995_1390_RED.browse.jpg",
+  "score": [
+   329,
+   227,
+   1241,
+   1489
+  ],
+  "shape": [
+   3955,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_093199_1390": {
+  "id": "ESP_093199_1390",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-06-14",
+  "lat": -40.6727,
+  "lon": 199.197,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093100_093199/ESP_093199_1390/ESP_093199_1390_RED.browse.jpg",
+  "score": [
+   193,
+   131,
+   1106,
+   673
+  ],
+  "shape": [
+   3015,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_076014_1740": {
+  "id": "ESP_076014_1740",
+  "title": "Triangular faceted spurs in east Candor Chasma",
+  "date": "2022-10-14",
+  "lat": -6.0658,
+  "lon": 291.872,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_076000_076099/ESP_076014_1740/ESP_076014_1740_RED.browse.jpg",
+  "score": [
+   136,
+   0,
+   1380,
+   1405
+  ],
+  "shape": [
+   5752,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_060987_1545": {
+  "id": "ESP_060987_1545",
+  "title": "Isolated mound or inselberg in Tyrrhena Terra",
+  "date": "2019-07-31",
+  "lat": -25.0199,
+  "lon": 87.7337,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_060900_060999/ESP_060987_1545/ESP_060987_1545_RED.browse.jpg",
+  "score": [
+   140,
+   74,
+   1410,
+   1898
+  ],
+  "shape": [
+   3412,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_067824_1320": {
+  "id": "ESP_067824_1320",
+  "title": "Layered knobs and rectilinear ridges in Nereidum Montes",
+  "date": "2021-01-14",
+  "lat": -47.647,
+  "lon": 304.486,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_067800_067899/ESP_067824_1320/ESP_067824_1320_RED.browse.jpg",
+  "score": [
+   216,
+   99,
+   775,
+   1767
+  ],
+  "shape": [
+   4151,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_093102_1255": {
+  "id": "ESP_093102_1255",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-06-06",
+  "lat": -53.9981,
+  "lon": 329.765,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_093100_093199/ESP_093102_1255/ESP_093102_1255_RED.browse.jpg",
+  "score": [
+   161,
+   111,
+   503,
+   711
+  ],
+  "shape": [
+   2772,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_094056_1370": {
+  "id": "ESP_094056_1370",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-08-20",
+  "lat": -42.6637,
+  "lon": 198.986,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094000_094099/ESP_094056_1370/ESP_094056_1370_RED.browse.jpg",
+  "score": [
+   181,
+   137,
+   941,
+   2457
+  ],
+  "shape": [
+   2931,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_074972_1410": {
+  "id": "ESP_074972_1410",
+  "title": "Rectilinear ridges",
+  "date": "2022-07-25",
+  "lat": -38.7256,
+  "lon": 302.886,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_074900_074999/ESP_074972_1410/ESP_074972_1410_RED.browse.jpg",
+  "score": [
+   157,
+   130,
+   1522,
+   2468
+  ],
+  "shape": [
+   5346,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092377_1345": {
+  "id": "ESP_092377_1345",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-04-11",
+  "lat": -45.1918,
+  "lon": 325.874,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092300_092399/ESP_092377_1345/ESP_092377_1345_RED.browse.jpg",
+  "score": [
+   233,
+   165,
+   1585,
+   430
+  ],
+  "shape": [
+   4168,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_085838_1740": {
+  "id": "ESP_085838_1740",
+  "title": "Triangular faceted spurs in east Candor Chasma",
+  "date": "2024-11-17",
+  "lat": -5.838,
+  "lon": 293.223,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_085800_085899/ESP_085838_1740/ESP_085838_1740_RED.browse.jpg",
+  "score": [
+   372,
+   66,
+   1230,
+   2930
+  ],
+  "shape": [
+   4046,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092443_1320": {
+  "id": "ESP_092443_1320",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-04-16",
+  "lat": -48.0857,
+  "lon": 323.781,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092400_092499/ESP_092443_1320/ESP_092443_1320_RED.browse.jpg",
+  "score": [
+   147,
+   90,
+   1239,
+   227
+  ],
+  "shape": [
+   2500,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_094057_1390": {
+  "id": "ESP_094057_1390",
+  "title": "Triangular scars on hillslopes",
+  "date": "2026-08-20",
+  "lat": -40.6428,
+  "lon": 171.324,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_094000_094099/ESP_094057_1390/ESP_094057_1390_RED.browse.jpg",
+  "score": [
+   137,
+   73,
+   1682,
+   2261
+  ],
+  "shape": [
+   4320,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_051225_1315": {
+  "id": "ESP_051225_1315",
+  "title": "Straight ridge in Copernicus Crater",
+  "date": "2017-06-30",
+  "lat": -48.362,
+  "lon": 187.897,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_051200_051299/ESP_051225_1315/ESP_051225_1315_RED.browse.jpg",
+  "score": [
+   457,
+   209,
+   1653,
+   1801
+  ],
+  "shape": [
+   3154,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_025997_1850": {
+  "id": "ESP_025997_1850",
+  "title": "Intersection of ridges in Pavonis Mons",
+  "date": "2012-02-12",
+  "lat": 4.7941,
+  "lon": 244.203,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_025900_025999/ESP_025997_1850/ESP_025997_1850_RED.browse.jpg",
+  "score": [
+   223,
+   0,
+   1752,
+   3297
+  ],
+  "shape": [
+   4989,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_049664_1440": {
+  "id": "ESP_049664_1440",
+  "title": "Sample of surface of interior mound in Hale Crater",
+  "date": "2017-03-01",
+  "lat": -35.5938,
+  "lon": 324.608,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_049600_049699/ESP_049664_1440/ESP_049664_1440_RED.browse.jpg",
+  "score": [
+   138,
+   74,
+   1718,
+   2310
+  ],
+  "shape": [
+   4447,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_066901_1360": {
+  "id": "ESP_066901_1360",
+  "title": "Intersection of ridge with plain",
+  "date": "2020-11-03",
+  "lat": -43.7348,
+  "lon": 287.658,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_066900_066999/ESP_066901_1360/ESP_066901_1360_RED.browse.jpg",
+  "score": [
+   238,
+   133,
+   464,
+   1826
+  ],
+  "shape": [
+   4237,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_034392_1950": {
+  "id": "ESP_034392_1950",
+  "title": "West Arabia region crater with layered mound in THEMIS V06316014",
+  "date": "2013-11-27",
+  "lat": 14.8145,
+  "lon": 10.5327,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_034300_034399/ESP_034392_1950/ESP_034392_1950_RED.browse.jpg",
+  "score": [
+   68,
+   0,
+   691,
+   2029
+  ],
+  "shape": [
+   4362,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_092840_0985": {
+  "id": "ESP_092840_0985",
+  "title": "Monitor defrosting patterns on ridges at site dubbed Inca City",
+  "date": "2026-05-17",
+  "lat": -81.3272,
+  "lon": 299.73,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_092800_092899/ESP_092840_0985/ESP_092840_0985_RED.browse.jpg",
+  "score": [
+   84,
+   0,
+   1533,
+   691
+  ],
+  "shape": [
+   1068,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_076659_2105": {
+  "id": "ESP_076659_2105",
+  "title": "Troughs and ridges in Chryse Planitia",
+  "date": "2022-12-03",
+  "lat": 30.1816,
+  "lon": 321.334,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_076600_076699/ESP_076659_2105/ESP_076659_2105_RED.browse.jpg",
+  "score": [
+   274,
+   103,
+   441,
+   2658
+  ],
+  "shape": [
+   6051,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_072637_1800": {
+  "id": "ESP_072637_1800",
+  "title": "Layers around mesa in Hydraotes Chaos",
+  "date": "2022-01-24",
+  "lat": -0.0979,
+  "lon": 327.028,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_072600_072699/ESP_072637_1800/ESP_072637_1800_RED.browse.jpg",
+  "score": [
+   110,
+   80,
+   786,
+   2792
+  ],
+  "shape": [
+   4388,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_056448_1085": {
+  "id": "ESP_056448_1085",
+  "title": "Ridged terrain at high southern latitude",
+  "date": "2018-08-11",
+  "lat": -71.0642,
+  "lon": 165.584,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_056400_056499/ESP_056448_1085/ESP_056448_1085_RED.browse.jpg",
+  "score": [
+   223,
+   0,
+   1518,
+   2853
+  ],
+  "shape": [
+   4054,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_047309_1500": {
+  "id": "ESP_047309_1500",
+  "title": "Ridges and light-toned outcrops north of Atlantis Chaos",
+  "date": "2016-08-29",
+  "lat": -29.751,
+  "lon": 181.818,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_047300_047399/ESP_047309_1500/ESP_047309_1500_RED.browse.jpg",
+  "score": [
+   159,
+   0,
+   1673,
+   4032
+  ],
+  "shape": [
+   6731,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_016301_2250": {
+  "id": "ESP_016301_2250",
+  "title": "Mesa island in east Acidalia Planitia",
+  "date": "2010-01-17",
+  "lat": 44.6964,
+  "lon": 352.274,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_016300_016399/ESP_016301_2250/ESP_016301_2250_RED.browse.jpg",
+  "score": [
+   237,
+   0,
+   1102,
+   1653
+  ],
+  "shape": [
+   4911,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_085542_1370": {
+  "id": "ESP_085542_1370",
+  "title": "Ridges and channels west of Reull Vallis",
+  "date": "2024-10-25",
+  "lat": -42.7282,
+  "lon": 97.3879,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_085500_085599/ESP_085542_1370/ESP_085542_1370_RED.browse.jpg",
+  "score": [
+   298,
+   173,
+   612,
+   1343
+  ],
+  "shape": [
+   2896,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_084383_2265": {
+  "id": "ESP_084383_2265",
+  "title": "Flows along mound in Protonilus Mensae",
+  "date": "2024-07-27",
+  "lat": 46.2188,
+  "lon": 48.5531,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_084300_084399/ESP_084383_2265/ESP_084383_2265_RED.browse.jpg",
+  "score": [
+   144,
+   86,
+   1358,
+   1828
+  ],
+  "shape": [
+   2895,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_088330_1560": {
+  "id": "ESP_088330_1560",
+  "title": "Olivine-rich material around ridge in Thaumasia Planum",
+  "date": "2025-05-31",
+  "lat": -23.5474,
+  "lon": 296.528,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_088300_088399/ESP_088330_1560/ESP_088330_1560_RED.browse.jpg",
+  "score": [
+   161,
+   0,
+   1591,
+   1967
+  ],
+  "shape": [
+   4334,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "PSP_009064_2315": {
+  "id": "PSP_009064_2315",
+  "title": "Lobate debris apron with ridge-like structures in Tempe Terra",
+  "date": "2008-07-02",
+  "lat": 51.2888,
+  "lon": 289.13,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/PSP/ORB_009000_009099/PSP_009064_2315/PSP_009064_2315_RED.browse.jpg",
+  "score": [
+   53,
+   0,
+   674,
+   491
+  ],
+  "shape": [
+   4497,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_068073_2275": {
+  "id": "ESP_068073_2275",
+  "title": "Knob on Acidalia Mensa",
+  "date": "2021-02-02",
+  "lat": 47.6997,
+  "lon": 339.236,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_068000_068099/ESP_068073_2275/ESP_068073_2275_RED.browse.jpg",
+  "score": [
+   161,
+   109,
+   1373,
+   1889
+  ],
+  "shape": [
+   2621,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_014378_1755": {
+  "id": "ESP_014378_1755",
+  "title": "Western edge of layered mound in Juventae Chasma",
+  "date": "2009-08-20",
+  "lat": -4.5285,
+  "lon": 297.242,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_014300_014399/ESP_014378_1755/ESP_014378_1755_RED.browse.jpg",
+  "score": [
+   185,
+   82,
+   253,
+   1029
+  ],
+  "shape": [
+   3727,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_064245_2020": {
+  "id": "ESP_064245_2020",
+  "title": "Ridge at valley terminus inside crater in far eastern Arabia Terra",
+  "date": "2020-04-10",
+  "lat": 21.8309,
+  "lon": 52.9871,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_064200_064299/ESP_064245_2020/ESP_064245_2020_RED.browse.jpg",
+  "score": [
+   203,
+   114,
+   1280,
+   1067
+  ],
+  "shape": [
+   3010,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_074505_1970": {
+  "id": "ESP_074505_1970",
+  "title": "Ridges in Isidis Planitia",
+  "date": "2022-06-18",
+  "lat": 16.6626,
+  "lon": 87.3701,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_074500_074599/ESP_074505_1970/ESP_074505_1970_RED.browse.jpg",
+  "score": [
+   187,
+   93,
+   389,
+   2517
+  ],
+  "shape": [
+   3387,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_067043_2215": {
+  "id": "ESP_067043_2215",
+  "title": "Layered mesa in crater west of Semeykin Crater",
+  "date": "2020-11-14",
+  "lat": 41.2904,
+  "lon": 1.4216,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_067000_067099/ESP_067043_2215/ESP_067043_2215_RED.browse.jpg",
+  "score": [
+   122,
+   65,
+   673,
+   2973
+  ],
+  "shape": [
+   4375,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ },
+ "ESP_022114_1660": {
+  "id": "ESP_022114_1660",
+  "title": "Impact into possible olivine-rich ridged plains on floor of Huygens Crater",
+  "date": "2011-04-15",
+  "lat": -14.1127,
+  "lon": 56.5512,
+  "browse": "https://hirise-pds.lpl.arizona.edu/PDS/EXTRAS/RDR/ESP/ORB_022100_022199/ESP_022114_1660/ESP_022114_1660_RED.browse.jpg",
+  "score": [
+   283,
+   132,
+   1666,
+   612
+  ],
+  "shape": [
+   2313,
+   2048
+  ],
+  "scanned": "2026-12-30"
+ }
+}
