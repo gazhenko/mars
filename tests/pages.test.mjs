@@ -18,7 +18,7 @@ test("Pages loads all local assets inside the project path", async () => {
 });
 
 test("Pages includes both views of every crop and both scan logs", async () => {
-  for (const name of ["ctx", "scans", "windows", "index"]) {
+  for (const name of ["ctx", "scans", "windows", "index", "findings"]) {
     const file = "survey/" + name + ".json";
     assert.equal(
       await readFile("out/" + file, "utf8"),
@@ -26,6 +26,15 @@ test("Pages includes both views of every crop and both scan logs", async () => {
     );
   }
   const windows = JSON.parse(await readFile("out/survey/windows.json", "utf8"));
+  const findings = JSON.parse(
+    await readFile("out/survey/findings.json", "utf8"),
+  );
+  for (const [slug] of findings) {
+    assert.ok(
+      windows[slug] && html.includes("./survey/" + slug + "-detail.webp"),
+      slug,
+    );
+  }
   for (const key in windows) {
     for (const mode of ["detail", "wide"]) {
       await access("out/survey/" + key + "-" + mode + ".webp");

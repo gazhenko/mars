@@ -35,7 +35,6 @@ test("renders the survey with metadata and all leads", async () => {
   assert.match(html, /Orbital survey/);
   assert.match(html, /https:\/\/example.org\/og.png/);
   assert.doesNotMatch(html, /codex-preview/);
-  for (const key in await read("windows"))
-    if (!["wall19", "wall24"].includes(key))
-      assert.ok(html.includes(key + "-detail.webp"));
+  for (const [slug] of await read("findings"))
+    assert.ok(html.includes(slug + "-detail.webp"));
 });

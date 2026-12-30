@@ -1,0 +1,92 @@
+[
+  [
+    "wall",
+    "Ridge and mound",
+    "Nepenthes Mensae",
+    "Ridges",
+    "Reference",
+    "The ridge, mound and nearby pits recur in three CTX passes over 16 years. The clip cites the 2008 frame. The ridge appears above the mound in detector order. Changing shadows alter the apparent shape, especially in 2024.",
+    "The ridge spans roughly 500 pixels, about 2.7 km at the nominal scale. Compare the two ends across years. The repeat views support a persistent landform. Determining its height and origin would require more evidence."
+  ],
+  [
+    "shield",
+    "Four-sided mesa",
+    "Western Cydonia",
+    "Mesas",
+    "Cataloged",
+    "Four long edges surround a broad, textured top. The outline looks almost rectangular at first glance. Its sides bend and the lower corner breaks into several steps.",
+    "HiRISE identifies a flat-topped mesa. Compare its uneven margins with the smaller scarps in the wider scene."
+  ],
+  [
+    "triangle",
+    "Triangular knob",
+    "Cerberus region",
+    "Mounds",
+    "Follow-up",
+    "A bright flank meets two darker slopes along a sharp crest. One end is blunt and the other tapers to a point. Several nearby hills have similar shading.",
+    "Check whether the slopes follow the orientation of other knobs on this plain. A stereo pair would help distinguish a peaked summit from a flat top."
+  ],
+  [
+    "hollow",
+    "Triangular hollow",
+    "Nepenthes Mensae",
+    "Craters",
+    "Follow-up",
+    "A dark arc and a bright triangular patch make a nested outline. A small pit lies within it. Fine, parallel ripples continue along one edge.",
+    "The feature is near the detector margin. A more central view could help separate shading across the frame from real changes in slope."
+  ],
+  [
+    "parallel",
+    "Parallel ridges",
+    "Arabia Terra",
+    "Ridges",
+    "Follow-up",
+    "Two nearly parallel lines end abruptly at a rough patch. Several shorter segments farther across the plain share their direction.",
+    "Look for offsets or branches in full-resolution data. Erosion along parallel fractures is one explanation to test."
+  ],
+  [
+    "summit",
+    "Pyramidal mound",
+    "Syrtis Major Planum",
+    "Mounds",
+    "Cataloged",
+    "Several ridges converge near a bright crest. The HiRISE team highlights bright material on the western slope and asks how it compares with material excavated by a nearby crater.",
+    "The published description names the shape. Composition and formation remain open questions. Compare the bright outcrops in the mission team's color view."
+  ],
+  [
+    "knob",
+    "Crater-side mound",
+    "Northern plains",
+    "Craters",
+    "Follow-up",
+    "The round depression and neighboring mound touch at their margins. The light and dark sides are reversed between them, consistent with opposite relief.",
+    "Check the raised rim and surrounding ejecta for continuity. Proximity alone cannot establish that the features formed together."
+  ],
+  [
+    "wedge",
+    "Wedge-shaped mesa",
+    "Cydonia",
+    "Mesas",
+    "Cataloged",
+    "A triangular outline narrows toward a small projection. A thin ridge follows its lower side. The broader scene shows several eroded slopes with similar textures.",
+    "The archive describes mesas here. Look for the same layers across the adjacent outcrops to test whether erosion shaped the wedge."
+  ],
+  [
+    "network",
+    "Ridge intersections",
+    "Southern highlands",
+    "Ridges",
+    "Cataloged",
+    "Narrow ridges meet at abrupt angles below two depressions. Following the lines outward reveals branching and irregular widths.",
+    "The HiRISE target description identifies rectilinear ridges. Check whether the lines continue across local changes in elevation."
+  ],
+  [
+    "pair",
+    "Opposing facets",
+    "Cerberus region",
+    "Mounds",
+    "Follow-up",
+    "Two angular landforms have facing points. A narrow dark line crosses the plain just beyond the smaller one. This is a second crop of the Cerberus observation.",
+    "Compare the edges with those of the triangular knob farther along the same strip. These crops share one exposure and cannot independently confirm each other."
+  ]
+]

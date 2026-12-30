@@ -12,7 +12,7 @@ Use Node.js 22.13 or newer and run `npm ci`. Start the local app with `npm run d
 
 ## GitHub Pages
 
-Pushes to `main` build, test and deploy the static site with [GitHub Actions](https://github.com/gazhenko/mars/actions/workflows/pages.yml). Pages reflects the survey data committed here. The local archive cache stays outside Git.
+Pushes to `main` build, test and deploy the static site with [GitHub Actions](https://github.com/gazhenko/mars/actions/workflows/pages.yml). The daily survey publishes its reviewed data to `public/survey/` in one commit. This includes both scan logs, the catalog summary, findings, crop coordinates and the corresponding WebP images. The archive cache stays outside Git. A run with no changes skips the commit.
 
 Run `npm run build:pages` followed by `node --test tests/pages.test.mjs` to verify the export in `out/`. For a different deployment, set `PAGES_URL` to the full site URL including the trailing slash before running both commands.
 
