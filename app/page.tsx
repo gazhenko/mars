@@ -160,7 +160,10 @@ export default function Page() {
       <main>
         <section className="hero">
           <div className="sky" aria-hidden>
-            <div className="mars" />
+            <div
+              className="mars"
+              style={{ backgroundImage: "url('./mars.jpg')" }}
+            />
             <div className="orbit" />
             <div className="orbit second" />
             <span className="mark">+</span>
@@ -232,7 +235,7 @@ export default function Page() {
                     <button key={slug} className="card" onClick={() => open(i)}>
                       <div className="photo">
                         <img
-                          src={"/survey/" + slug + "-detail.webp"}
+                          src={"./survey/" + slug + "-detail.webp"}
                           alt={desc}
                           loading={i < 3 ? "eager" : "lazy"}
                         />
@@ -265,7 +268,7 @@ export default function Page() {
             <>
               <div className="toolbar">
                 <h2>Scan log</h2>
-                <a className="download" href="/survey/scans.json" download>
+                <a className="download" href="./survey/scans.json" download>
                   <Download size={15} /> HiRISE data
                 </a>
               </div>
@@ -284,7 +287,7 @@ export default function Page() {
                   Other cameras and missions remain outside this sample. The
                   latest capture in the HiRISE index is {date(catalog.latest)}.
                 </p>
-                <a href="/survey/ctx.json" download>
+                <a href="./survey/ctx.json" download>
                   Download CTX data <Download size={14} />
                 </a>
               </div>
@@ -479,7 +482,7 @@ export default function Page() {
                       ")",
                   }}
                   src={
-                    "/survey/" + view + (wide ? "-wide" : "-detail") + ".webp"
+                    "./survey/" + view + (wide ? "-wide" : "-detail") + ".webp"
                   }
                 />
               </div>
@@ -501,7 +504,7 @@ export default function Page() {
                 <a
                   aria-label="Open full image"
                   href={
-                    "/survey/" + view + (wide ? "-wide" : "-detail") + ".webp"
+                    "./survey/" + view + (wide ? "-wide" : "-detail") + ".webp"
                   }
                   target="_blank"
                   rel="noreferrer"
