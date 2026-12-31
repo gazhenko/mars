@@ -653,5 +653,74 @@
   "scale": 5.49,
   "lines": [],
   "scanned": "2026-12-30"
+ },
+ "T01_000807_2205_XN_40N010W": {
+  "id": "T01_000807_2205_XN_40N010W",
+  "title": "Cydonia Mensae landforms",
+  "lat": 40.1916,
+  "lon": 349.8933,
+  "date": "2006-09-28",
+  "raw": "https://d32ky7zsovnyu5.cloudfront.net/CTX/mrox_0003/data/T01_000807_2205_XN_40N010W.IMG",
+  "source": "https://ode.rsl.wustl.edu/mars/indexproductpage.aspx?product_id=T01_000807_2205_XN_40N010W&product_idGeo=9029957",
+  "shape": [
+   8192,
+   5056
+  ],
+  "scale": 5.87,
+  "lines": [
+   [
+    101,
+    3876,
+    4046
+   ]
+  ],
+  "scanned": "2026-12-31"
+ },
+ "T01_000805_2125_XN_32N314W": {
+  "id": "T01_000805_2125_XN_32N314W",
+  "title": "North-northeast Arabia Terra landforms",
+  "lat": 32.2094,
+  "lon": 45.5384,
+  "date": "2006-09-28",
+  "raw": "https://d32ky7zsovnyu5.cloudfront.net/CTX/mrox_0003/data/T01_000805_2125_XN_32N314W.IMG",
+  "source": "https://ode.rsl.wustl.edu/mars/indexproductpage.aspx?product_id=T01_000805_2125_XN_32N314W&product_idGeo=9029901",
+  "shape": [
+   15360,
+   5056
+  ],
+  "scale": 5.76,
+  "lines": [
+   [
+    149,
+    2699,
+    13724
+   ],
+   [
+    146,
+    2700,
+    13724
+   ],
+   [
+    117,
+    1164,
+    3781
+   ],
+   [
+    117,
+    1072,
+    3736
+   ],
+   [
+    108,
+    3464,
+    3463
+   ],
+   [
+    108,
+    3454,
+    3500
+   ]
+  ],
+  "scanned": "2026-12-31"
  }
 }
